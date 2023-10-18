@@ -1,7 +1,20 @@
+## 2022-09-01 3.0第一期
 ![2022-09-01 3.0第一期](https://github.com/HpH65/Genshin-Abyss/assets/136041499/168c9d42-258a-4986-96f6-811bb5655c24)
+
+***
+## 2022-09-16 3.0第二期
 ![2022-09-16 3.0第二期](https://github.com/HpH65/Genshin-Abyss/assets/136041499/a986fd7a-6808-427a-86e7-3afd99736f6f)
+
+***
+## 2022-10-01 3.1第一期
 ![2022-10-01 3.1第一期](https://github.com/HpH65/Genshin-Abyss/assets/136041499/07ea3544-245b-4048-8af4-f5cc3385fe1a)
+
+***
+## 2022-10-16 3.1第二期
 ![2022-10-16 3.1第二期](https://github.com/HpH65/Genshin-Abyss/assets/136041499/b19603d5-1d94-4abf-b8e3-6c963f2228c3)
+
+***
+## 2022-11-01 3.1第三期
 ![2022-11-01 3.1第三期](https://github.com/HpH65/Genshin-Abyss/assets/136041499/e5f3ad95-e95c-42be-933e-6c6b44e5ebcd)
 ![2022-11-16 3.2第一期](https://github.com/HpH65/Genshin-Abyss/assets/136041499/9ef9ce81-ca4c-4f19-b5e9-f7a5d376f44f)
 ![2022-12-01 3.2第二期](https://github.com/HpH65/Genshin-Abyss/assets/136041499/e3c32936-9ba3-4ecf-977b-08eba1ca5814)
